@@ -16,7 +16,6 @@ Claude Code skills I use day to day, packaged as a plugin marketplace with two p
 | [`repo-glowup`](skills/repo-glowup) | Audits and upgrades a repo's discoverability: README, badges, package metadata, social preview card, CI, CHANGELOG/CONTRIBUTING, GitHub description and topics, and an optional landing page. | python3 ≥ 3.8 and git. Optional: an authenticated `gh`, for reading and setting the GitHub description and topics. Chrome or Chromium for social cards (macOS app paths, or `google-chrome`/`chromium` on `PATH`). |
 | [`devto-post`](skills/devto-post) | Researches, drafts and loads a dev.to article in your voice, waits for you to publish it by hand, then drafts the matching LinkedIn promo and schedules it once you approve. | Claude in Chrome, logged in to dev.to and LinkedIn; python3; `rsvg-convert` (librsvg); curl. |
 | **`studio` plugin** | | |
-| [`gemini-voices`](skills/gemini-voices) | Generates video voices with Gemini (narration, characters, two-voice dialogue) and splits a dialogue into one file per line. Written in French. | `uv` (or python3 with `google-genai` and `numpy`), `ffmpeg`, and a `GEMINI_API_KEY`. |
 | [`sound-design`](skills/sound-design) | Adds sound design to short videos: CC0 whooshes, pops, impacts, typing and dings timed to on-screen text and transitions, mixed under the voice. Ships 12 CC0 sounds and can add more from Freesound. Written in French. | python3 ≥ 3.8 and `ffmpeg`. Optional: a `FREESOUND_API_KEY` to add sounds from Freesound. |
 | [`studio-mate`](skills/studio-mate) | Your companion for piloting video studios from Notion, without code or GitHub: what is waiting for you across all studios, validate or reject ideas, review feedback, unblock a video, pick a date, add an idea or a channel to watch. It never generates, renders or publishes. Written in French. | The Notion connector, and a « 🗂️ Mes studios » page in Notion (it offers to create it). Works in the Claude app (phone, claude.ai) as well as Claude Code. |
 
@@ -31,7 +30,6 @@ Once a skill is installed, just ask in plain words; the skill triggers on its ow
 | --- | --- |
 | `repo-glowup` | "Glow up this repo's README and GitHub metadata." |
 | `devto-post` | "Write a dev.to post about how we cut our CI time in half." |
-| `gemini-voices` | « Génère la narration de cet épisode avec Gemini, voix Charon, ton documentaire. » |
 | `sound-design` | « Ajoute du sound design à cette vidéo » · « plus punchy » · « remplace le son de frappe ». |
 | `studio-mate` | « Qu'est-ce que j'ai à faire ? » · « Je garde les idées 2 et 5 de Motion de Culture » · « La vidéo sur les volcans, c'est bon pour samedi 18 h ». |
 
@@ -46,13 +44,6 @@ Once a skill is installed, just ask in plain words; the skill triggers on its ow
 - What it never does: click Publish on dev.to, or post to LinkedIn on its own. The article
   always goes out by hand, and the LinkedIn post is scheduled at least an hour ahead, only
   after you approve its text and time.
-
-### Notes on `gemini-voices`
-
-- One generation is one API call: it announces the number of calls first, never retries on
-  its own, and never overwrites an existing file.
-- The key is read from `GEMINI_API_KEY` or a `.env` in the project; it is never printed or
-  asked for in the chat.
 
 ### Notes on `sound-design`
 
@@ -109,7 +100,6 @@ Clone the repo, then symlink or copy the skill you want into `~/.claude/skills/`
 git clone https://github.com/killerwolf/skills.git
 ln -s "$(pwd)/skills/skills/repo-glowup" ~/.claude/skills/repo-glowup
 ln -s "$(pwd)/skills/skills/devto-post" ~/.claude/skills/devto-post
-ln -s "$(pwd)/skills/skills/gemini-voices" ~/.claude/skills/gemini-voices
 ln -s "$(pwd)/skills/skills/sound-design" ~/.claude/skills/sound-design
 ln -s "$(pwd)/skills/skills/studio-mate" ~/.claude/skills/studio-mate
 ```
@@ -139,7 +129,7 @@ skills/
 └── README.md
 ```
 
-Current plugins: `studio` (`gemini-voices`, `sound-design`, `studio-mate`) and `toolbox`
+Current plugins: `studio` (`sound-design`, `studio-mate`) and `toolbox`
 (`devto-post`, `repo-glowup`).
 
 ## Contributing

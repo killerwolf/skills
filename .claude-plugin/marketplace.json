@@ -12,11 +12,10 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/gemini-voices",
         "./skills/sound-design",
         "./skills/studio-mate"
       ],
-      "description": "Video studio skills: generate voices with Gemini, add sound design to short videos, and pilot your studios from Notion without code or GitHub. The skills are written in French.",
+      "description": "Video studio skills: add sound design to short videos, and pilot your studios from Notion without code or GitHub. The skills are written in French.",
       "version": "1.0.0",
       "author": {
         "name": "Hamdi Laadhari"
