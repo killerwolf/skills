@@ -12,10 +12,9 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/sound-design",
-        "./skills/studio-mate"
+        "./skills/sound-design"
       ],
-      "description": "Video studio skills: add sound design to short videos, and pilot your studios from Notion without code or GitHub. The skills are written in French.",
+      "description": "Video studio skills: add sound design to short videos, with CC0 sound effects timed to on-screen text. Written in French.",
       "version": "2.0.0",
       "author": {
         "name": "Hamdi Laadhari"
@@ -31,9 +30,7 @@
         "sound-design",
         "sfx",
         "audio",
-        "ffmpeg",
-        "notion",
-        "workflow"
+        "ffmpeg"
       ]
     },
     {

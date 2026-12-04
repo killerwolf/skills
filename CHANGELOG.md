@@ -13,6 +13,8 @@ and each skill's plugin version follows [Semantic Versioning](https://semver.org
 
 - **Breaking:** `gemini-voices` is removed from the `studio` plugin (now v2.0.0). Its master
   copy lives in a separate studio kit; updating `studio` drops `/studio:gemini-voices`.
+- **Breaking:** `studio-mate` is removed from the `studio` plugin (v2.0.0) and moves to a
+  private plugin. `studio` now holds `sound-design` only.
 
 ### Changed
 
