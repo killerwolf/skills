@@ -16,7 +16,7 @@
         "./skills/studio-mate"
       ],
       "description": "Video studio skills: add sound design to short videos, and pilot your studios from Notion without code or GitHub. The skills are written in French.",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": {
         "name": "Hamdi Laadhari"
       },
@@ -28,8 +28,6 @@
         "video",
         "shorts",
         "studio",
-        "text-to-speech",
-        "voice",
         "sound-design",
         "sfx",
         "audio",
